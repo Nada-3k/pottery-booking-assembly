@@ -1,0 +1,11 @@
+# Build output
+*.com
+*.exe
+*.obj
+*.lst
+*.symbol
+*.debug
+*.~asm
+
+.DS_Store
+Thumbs.db
